@@ -3,6 +3,17 @@
 Personal skills for Claude Code and Claude chat. The repo is one plugin plus the
 marketplace file that makes it installable.
 
+## Skills
+
+| Skill | What it does | Who starts it |
+| :- | :- | :- |
+| `scrutinize` | Questions a plan until nothing important is assumed | Claude or you |
+| `handoff` | Writes a document that lets a new conversation continue this one | Claude or you |
+| `lint` | Turns the corrections from a session into lasting fixes | You |
+| `setup-ruff` | Adds ruff, a pre-commit hook and a CI check to a Python project | You |
+| `summarize` | Condenses a long document, with pointers back to the source | You |
+| `check-install` | Confirms that the plugin works | You |
+
 ## Install
 
 ### Everywhere, from claude.ai (recommended)

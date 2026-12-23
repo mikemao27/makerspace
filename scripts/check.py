@@ -64,7 +64,7 @@ def check_skill(folder: Path) -> tuple[list[str], list[str]]:
             errors.append(f"description is {len(description)} characters, over 1024")
         if re.search(r"[<>]", description):
             errors.append("description must not contain < or >")
-        if "use when" not in description.lower():
+        if not re.search(r"use (only )?when", description.lower()):
             warnings.append("description has no 'Use when ...' trigger")
     if "TODO" in text:
         errors.append("SKILL.md still has a TODO")
