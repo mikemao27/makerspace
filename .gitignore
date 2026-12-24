@@ -1,2 +1,6 @@
 # Editor and IDE Settings
 .vscode
+
+# Miscellaneous and Unnecessary Files
+.DS_Store
+__pycache__/
