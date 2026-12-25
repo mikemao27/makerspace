@@ -1,0 +1,12 @@
+{
+  "name": "mikemao",
+  "description": "Personal Skills for Claude Code and Claude Chat.",
+  "owner": { "name": "mikemao27", "url": "https://github.com/mikemao27" },
+  "plugins": [
+    {
+      "name": "makerspace",
+      "source": "./",
+      "description": "Personal Skills for Claude Code and Claude Chat."
+    }
+  ]
+}
