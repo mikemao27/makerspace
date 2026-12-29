@@ -1,64 +1,32 @@
-# Makerspace
+# Makerspace: A Meaningful Skills Repository
 
-Personal skills for Claude Code and Claude chat. The repo is one plugin plus the
-marketplace file that makes it installable.
+These are my LLM and agent skills that I use every day. They cover a multitude of applications beyond engineering to productivity and everyday tasks. 
 
-## Install
+There is a sense that AI produces a lot of slop. Part of that is due to factors beyond our control such as how the LLM is trained (the diversity of the training data, and how it is pre-trained and post-trained can impact downstream performance) or the model context. Furthermore, prompting can be an art and LLMs can be especially picky. 
 
-### Everywhere, from claude.ai (recommended)
+Skills repositories have been around for a while and many of them have stood the test of time. However, for the everyday user, they may not be the best fit as a vast majority of their skills are clutter that no one would ever use. 
 
-1. In claude.ai, open **Customize > Plugins > Add > Add marketplace**.
-2. Enter `mikemao27/makerspace`. For a private repo, connect GitHub when asked.
-3. Add **Makerspace**, then turn on **Sync automatically** for the marketplace.
+**makerspace** is my answer to that. Every skill in this repository is a skill that has a purpose. Each skill is similarly easy to use. With these skills, you can go deep on one agent and trust it to produce high-quality, verifiable outputs regardless of your level of expertise or parallelize across multiple agents.
 
-Chat can use the skills right away. Claude Code downloads them the next time it
-starts, if you are signed in with the same account (version 2.1.273 or later).
-Bundled scripts need **Code execution and file creation** turned on in
-**Settings > Capabilities**.
+Star it, fork this repository, improve it, and make it your own! PRs and GitHub issues are welcome and encouraged.
 
-### Claude Code only
+## Why Use Skills at All?
+These skills are largely built to help with productivity and everyday pain points that plague us all. Oftentimes, we will encounter issues where we assume that the AI has understood what we've asked for, but upon seeing what it has built, we realize that our expectations couldn't have been further apart. Skills like `scrutinize` handles that perfectly (allowing you and your agent to initiate a **grilling session** and align your expectations before building). 
 
-```bash
-claude plugin marketplace add mikemao27/makerspace
-claude plugin install makerspace@mikemao
-```
+Another worry is that the outputs are too verbose. It has been shown that LLMs often prefer the longer response regardless of response quality. Hence, many outputs may seem too verbose or lack the exact formatting you desire. The fix is a set of shared expectations or even a set of specifications on how you want certain output formats (`summarize` and `explain-research`).
 
-Auto-update is off by default. Turn it on under `/plugin` > **Marketplaces**.
-Pick one of these two installs per account, not both.
+To ensure that generated code works, skills provide LLMs with tools to help verify that the code works as intended and meets all expectations.
 
-### Without GitHub
+> [!IMPORTANT]
+> Think of skills as a tool-box. And like any tool-box, too many tools leads to unwanted clutter. The skills here are meant to be purposeful.
 
-Run `uv run scripts/package.py` and upload `dist/plugin.zip` in
-**Customize > Plugins > Add > Upload plugin**.
+## Installation Instructions
+Installation instructions are coming soon!
 
-### Check that it worked
+## Skills Guide
+The skills included in this repository are as follows (organized by category alongside a brief explanation as to their purpose). A **user-invoked** skill can only be called (invoked) by the user by entering them as part of your prompt (`/skill-name`). In contrast, a **model-invoked** skill can be invoked by either the user, or the LLM.
 
-Ask Claude to "check my makerspace install". It should run a script and print its
-Python version.
-
-## Add a skill
-
-```bash
-uv run scripts/new_skill.py my-skill   # copies template/SKILL.md
-claude --plugin-dir .                  # try it in Claude Code
-uv run scripts/check.py                # names, descriptions, file paths, length
-uvx ruff check . && uvx ruff format .  # Python style
-```
-
-Push to `main` to release. There is no version number to raise, because installs
-follow the latest commit.
-
-## Layout
-
-| Path | What it is |
-| :- | :- |
-| `skills/<name>/SKILL.md` | One folder per skill, with optional `scripts/`, `references/` and `assets/` |
-| `.claude-plugin/` | `plugin.json` names the plugin, `marketplace.json` makes the repo installable |
-| `template/SKILL.md` | Starting point for new skills. Edit it to suit your style |
-| `scripts/` | Tools for working on this repo. They are not part of any skill |
-| `.claude/CLAUDE.md` | Instructions for Claude when it works on this repo |
-| `pyproject.toml` | ruff settings |
-
-claude.ai refuses an uploaded skill whose frontmatter has any field other than
-`name`, `description`, `license`, `compatibility`, `metadata` and
-`allowed-tools`. `check.py` warns about Claude Code-only fields.
+### Productivity Skills
+**User Invoked**:
+* `summarize`: Summarize any document.
+* `explain-research`: This is `summarize` but specialized for research papers and other technical works. 
