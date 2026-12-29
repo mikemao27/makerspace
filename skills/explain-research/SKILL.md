@@ -1,6 +1,6 @@
 ---
 name: explain-research
-description: Breaks down scientific and technical research papers into a structured summary covering the overview, key findings, methodology, figures, and core equations and algorithms. Use when the user uploads or pastes a research paper, preprint, study, or technical report, asks to explain, summarize, or break it down, or asks why an equation or algorithm works. For other readings, legal cases, or practical documents, use the summarize skill. 
+description: Breaks down scientific and technical research papers into a structured summary covering the overview, key findings, methodology, figures, and core equations and algorithms. Use when the user uploads or pastes a research paper, preprint, study, or technical report, asks to explain, summarize, or break it down, or asks why an equation or algorithm works. For other readings, legal cases, or practical documents, use the summarize skill. Use only when explicitly requested by the user. 
 ---
 
 # Explain Research
@@ -28,7 +28,7 @@ These rules apply at every depth:
 - If the user asks about one part, such as an equation, figure, or algorithm, explain only that part.
 - Otherwise, start with the paper title and cover each lens below in order. Skip any item the paper does not address.
 - Cite each claim from the paper by page, section, figure, or equation number. If there are none, use a short quote. Never guess a reference.
-- Start anything the paper does not say with "**Claude's explanation:**", including filled-in derivation steps.
+- Start anything the paper does not say with "**Assistant's explanation:**", including filled-in derivation steps.
 - If pages, figures, or equations are missing or unreadable, say so first.
 
 ## Analysis Lenses
@@ -43,7 +43,7 @@ Provide a plain-language synthesis of the research paper covering the following 
 Focus on the empirical results, theoretical proofs, or primary discoveries:
   - **Primary Results:** What did the experiments, data, or proofs actually show? Include specific metrics, benchmarks, figures, or statistical significance where reported as well as direct references to the paper when possible.
   - **Comparisons & Baselines:** How does the proposed approach perform against prior state-of-the-art methods or control groups?
-  - **Limitations & Edge Cases**: What failure modes, caveats, or boundaries do the authors report? What limitations are not reported or addressed (label these as Claude's explanation). 
+  - **Limitations & Edge Cases**: What failure modes, caveats, or boundaries do the authors report? What limitations are not reported or addressed (label these as Assistant's explanation). 
 
 ### Methodology
 Focus on how the authors arrived at their conclusions:
@@ -66,7 +66,7 @@ This is the most important section, so give it the most depth. Pick the 2-3 equa
   - **Worked Example:** Use small numbers for an equation, or trace a small input through an algorithm.
   - **Cost & Assumptions:** What must be true for it to work, and what are its time and memory costs, if relevant?
 
-At **deep**, fill in any derivation steps the paper skips. At **standard**, state in plain words what the derivation shows, and leave out the steps. If the authors do not say why they chose something, say so, then give the likely reason as Claude's explanation. Never present a guess as the authors' reasoning.
+At **deep**, fill in any derivation steps the paper skips. At **standard**, state in plain words what the derivation shows, and leave out the steps. If the authors do not say why they chose something, say so, then give the likely reason as Assistant's explanation. Never present a guess as the authors' reasoning.
 
 ### Implications and Future Work
   - **Future Work:** What are the broader impacts? How does this affect the field and what related future work may be important or interesting? Separate the authors' ideas from your own. 

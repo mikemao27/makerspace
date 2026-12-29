@@ -1,6 +1,6 @@
 ---
 name: summarize
-description: Condenses readings, articles, legal cases, and practical documents into a structured, citation-backed summary. Use when the user asks to summarize a document, article or reading, asks for the gist, key points or a TL;DR, or shares a long document and asks what it says. For research papers, use the explain-research skill.
+description: Condenses readings, articles, legal cases, and practical documents into a structured, citation-backed summary. Use when the user asks to summarize a document, article or reading, asks for the gist, key points or a TL;DR, or shares a long document and asks what it says. For research papers, use the explain-research skill. Use only when explicitly requested by the user. 
 ---
 
 # Summarize
