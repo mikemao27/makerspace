@@ -2,18 +2,18 @@
 
 These are my LLM and agent skills that I use every day. They cover a multitude of applications beyond engineering to productivity and everyday tasks. 
 
+Large skills repositories have a lot to offer, but it can be hard to know where to start. **makerspace** takes a different approach (opting for a small set of skills where each solves a problem that I've run into). If a skill didn't feel purposeful for me, I didn't include it in this repository.
+
 There is a sense that AI produces a lot of slop. Part of that is due to factors beyond our control such as how the LLM is trained (the diversity of the training data, and how it is pre-trained and post-trained can impact downstream performance) or the model context. Furthermore, prompting can be an art and LLMs can be especially picky. 
 
-Skills repositories have been around for a while and many of them have stood the test of time. However, for the everyday user, they may not be the best fit as a vast majority of their skills are clutter that no one would ever use. 
-
-**makerspace** is my answer to that. Every skill in this repository is a skill that has a purpose. Each skill is similarly easy to use. With these skills, you can go deep on one agent and trust it to produce high-quality, verifiable outputs regardless of your level of expertise or parallelize across multiple agents.
+With these skills, you can go deep on one agent and trust it to produce high-quality, verifiable outputs regardless of your level of expertise or parallelize across multiple agents.
 
 Star it, fork this repository, improve it, and make it your own! PRs and GitHub issues are welcome and encouraged.
 
 ## Why Use Skills at All?
-These skills are largely built to help with productivity and everyday pain points that plague us all. Oftentimes, we will encounter issues where we assume that the AI has understood what we've asked for, but upon seeing what it has built, we realize that our expectations couldn't have been further apart. Skills like `scrutinize` handles that perfectly (allowing you and your agent to initiate a **grilling session** and align your expectations before building). 
+These skills are largely built to help with productivity and everyday pain points that plague us all. Oftentimes, we will encounter issues where we assume that the AI has understood what we've asked for, but upon seeing what it has built, we realize that our expectations couldn't have been further apart. Skills like [`/scrutinize`](./skills/scrutinize/SKILL.md) handles that perfectly (allowing you and your agent to initiate a **grilling session** and align your expectations before building). 
 
-Another worry is that the outputs are too verbose. It has been shown that LLMs often prefer the longer response regardless of response quality. Hence, many outputs may seem too verbose or lack the exact formatting you desire. The fix is a set of shared expectations or even a set of specifications on how you want certain output formats (`summarize` and `explain-research`).
+Another worry is that the outputs are too verbose. It has been shown that LLMs often prefer the longer response regardless of response quality. Hence, many outputs may seem too verbose or lack the exact formatting you desire. The fix is a set of shared expectations or even a set of specifications on how you want certain output formats ([`/summarize`](./skills/summarize/SKILL.md) and [`/explain-research`](./skills/explain-research/SKILL.md)).
 
 To ensure that generated code works, skills provide LLMs with tools to help verify that the code works as intended and meets all expectations.
 
@@ -28,5 +28,9 @@ The skills included in this repository are as follows (organized by category alo
 
 ### Productivity Skills
 **User Invoked**:
-* `summarize`: Summarize any document.
-* `explain-research`: This is `summarize` but specialized for research papers and other technical works. 
+* [`/summarize`](./skills/summarize/SKILL.md): Summarize any document.
+* [`/explain-research`](./skills/explain-research/SKILL.md): This is [`/summarize`](./skills/summarize/SKILL.md) but specialized for research papers and other technical works. 
+
+### Development Skills
+**Model Invoked**:
+* [`/scrutinize`](./skills/scrutinize/SKILL.md): Stress-tests any plans, proposals, or designs with the user before implementation.
