@@ -24,7 +24,7 @@ To ensure that generated code works, skills provide LLMs with tools to help veri
 Installation instructions are coming soon!
 
 ## Skills Guide
-The skills included in this repository are as follows (organized by category alongside a brief explanation as to their purpose). A **user-invoked** skill can only be called (invoked) by the user by entering them as part of your prompt (`/skill-name`). In contrast, a **model-invoked** skill can be invoked by either the user, or the LLM.
+The skills included in this repository are as follows (organized by category alongside a brief explanation as to their purpose). A **user-invoked** skill is meant to only be called (invoked) by the user by entering them as part of your prompt (`/skill-name`). In contrast, a **model-invoked** skill can be invoked by either the user, or the LLM.
 
 ### Productivity Skills
 **User Invoked**:
