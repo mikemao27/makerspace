@@ -5,9 +5,10 @@ description: Writes a portable summary document that allows a new conversation t
 
 # Handoff
 
+## Objective
 Write a self-contained summary of the current conversation, assuming that the receiving party has zero prior context. Aim for roughly one page in length (slightly over is fine). Omit any section that has no relevant content.
 
-## Rules:
+## Rules
 * **Preserve User Intent**: Quote the user's exact words for core requirements, constraints, and preferences whenever possible.
 * **Be Honest**: Clearly label assumptions or guesses as `[Unverified/Guess]`. Never report code, commands, or solutions as "working" unless they were explicitly tested and confirmed in this session.
 * **Security**: Replace all passwords, API keys, tokens, secrets, or sensitive personal information with `[REDACTED]`.
