@@ -30,7 +30,7 @@ The skills included in this repository are as follows (organized by category alo
 **User Invoked**:
 * [`/summarize`](./skills/summarize/SKILL.md): Summarize any document.
 * [`/explain-research`](./skills/explain-research/SKILL.md): This is [`/summarize`](./skills/summarize/SKILL.md), but specialized for research papers and other technical works. 
-* [`handoff`](./skills/handoff/SKILL.md): Generates a handoff document of the current session so that work can be resume from a different interfaces or LLMs.
+* [`/handoff`](./skills/handoff/SKILL.md): Generates a handoff document of the current session so that work can be resume from a different interfaces or LLMs.
 
 ### Development Skills
 **Model Invoked**:

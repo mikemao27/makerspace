@@ -17,12 +17,12 @@ Use the exact markdown structure below when generating the handoff.
 
 ```markdown
 # Handoff: <Short Descriptive Title>
-**Generated**: <YYYY-MM-DD HOUR:MINUTE TIME-ZONE> or "Unknown" if the system time unknown.
+**Generated**: <YYYY-MM-DD HOUR:MINUTE TIME-ZONE> or "Unknown" if the system time is unknown.
 
 ## Goal
 What the user wants to achieve in this conversation, and how they will know when they've reached their goal.
 
-## Where Things Current Stand
+## Where Things Currently Stand
 * **Completed**: What has been finished and verified to be complete.
 * **In Progress**: The current state of active work.
 * **To Do**: What still needs to be done.
@@ -32,7 +32,7 @@ Any background information that is needed to understand the conversation such as
 
 ## Decisions
 * A list of key decisions made and why.
-* Approaches outright rejected or tried and file (so that the next session doesn't repeat the same mistakes).
+* Approaches outright rejected or tried and failed (so that the next session doesn't repeat the same mistakes).
 * User preferences, style rules, or technical constraints established in this conversation.
 
 ## Next Steps
@@ -43,7 +43,7 @@ Any unresolved questions or ambiguities that require user input before finishing
 ```
 
 ## Deliver It
-1. **Save or Output**: Save the document as `handoff-<title>.md` (converting the title to lowercase-kebab-case with no special characters) in the current working directory or as a downloadable file. If file creation is unavailable, output the document as a single markdown code block.
+1. **Save or Output**: Save the document as `handoff-<title>.md` (converting the title to lowercase-kebab-case with no special characters) in the current working directory or as a downloadable file. If file creation is unavailable, output the document as a single markdown code block. If you output it as a single markdown code block, be sure to use four backticks (````) to wrap it as code snippets could otherwise end the output prematurely.
 2. **Provide Resume Prompt**: Tell the user where the file was saved (if applicable) and provide this copy-pasteable prompt to start their next session:
 
 ```
