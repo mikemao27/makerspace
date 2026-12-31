@@ -29,8 +29,9 @@ The skills included in this repository are as follows (organized by category alo
 ### Productivity Skills
 **User Invoked**:
 * [`/summarize`](./skills/summarize/SKILL.md): Summarize any document.
-* [`/explain-research`](./skills/explain-research/SKILL.md): This is [`/summarize`](./skills/summarize/SKILL.md) but specialized for research papers and other technical works. 
+* [`/explain-research`](./skills/explain-research/SKILL.md): This is [`/summarize`](./skills/summarize/SKILL.md), but specialized for research papers and other technical works. 
 
 ### Development Skills
 **Model Invoked**:
 * [`/scrutinize`](./skills/scrutinize/SKILL.md): Stress-tests any plans, proposals, or designs with the user before implementation.
+* [`/harden`](./skills/harden/SKILL.md): Find and prevent unhandled errors ("gacks"). 
