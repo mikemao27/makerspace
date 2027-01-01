@@ -36,3 +36,14 @@ The skills included in this repository are as follows (organized by category alo
 **Model Invoked**:
 * [`/scrutinize`](./skills/scrutinize/SKILL.md): Stress-tests any plans, proposals, or designs with the user before implementation.
 * [`/harden`](./skills/harden/SKILL.md): Find and prevent unhandled errors ("gacks"). 
+* [`/code-review`](./skills/code-review/SKILL.md): Performs a code-review of the CL.
+
+> [!NOTE]
+> Anthropic already has a `/code-review` skill. As such, if the **makerspace** `/code-review` skill is copied into Claude, then it will overwrite the pre-existing Claude skill. If **makerspace** is installed as a plugin, then both `/code-review` skills will exist, with the **makerspace** one listed as `/makerspace:code-review`.
+
+## Credits
+- `/code-review` is adapted from [Addy Osmani's agent-skills Repository](https://github.com/addyosmani/agent-skills) (MIT) and draws on [Google's Engineering Practices](https://google.github.io/eng-practices/).
+- The idea for this repository came from [Matt Pocock's skills Repository](https://github.com/mattpocock/skills) and [Lauren Tan's pstack Repository](https://github.com/cursor/plugins/tree/main/pstack).
+
+## License
+This repository operates under an MIT license.
