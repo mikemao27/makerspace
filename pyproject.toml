@@ -2,4 +2,4 @@
 line-length = 88
 
 [tool.ruff.lint]
-ignore = ["UP006", "UP035", "S110", "S112", "BLE001"]
+ignore = ["UP006", "UP035", "S110", "S112", "BLE001", "I001"]

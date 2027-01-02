@@ -17,18 +17,20 @@ Make sure the user never sees an error that was not planned for. Prevent the err
 - **Limits**: Handling too much data, too many requests, or running out of memory or time.
 
 ## Step-by-Step Process
-1. **Find**: List each place that can fail and the input or event that would cause it. If you can't name a realistic cause, leave it out.
-2. If the user only asked for a review or audit, stop after step one and output the final report. Otherwise, apply fixes as needed.
-3. **Prevent**: Check outside data once where it enters the program. Don't repeat the check deeper in the code. **Trust internal boundaries**. Once data is validated at the system boundary (an API route, CLI parser, file reader, etc.), don't add un-necessary defensive checks inside internal helper functions.
-4. **Handle**: If a failure can't be prevented, catch it where the program can do something useful, such as retry, ask again, or stop with a clear message.
-5. **Add a Safety Net**: Make sure one handler at the outermost level of the program catches anything unexpected. It logs the full error and shows the user a short, helpful message. Use the framework's own handler if it has one. 
-6. **Test**: Run each fix with the input that would have caused the failure. If you can't run the code, say so and give the user the inputs to try. Run existing or temporary tests to verify each fix, and remove any temporary test harnesses before finishing.
+1. **Find**: List each place that can fail and the input or event that would cause it. If you can't name a realistic cause, leave it out. A one-line `TypeError: ...` or `KeyError: ...` still counts as a crash unless the program wrote that message for the user.
+2. **Stop Here for Audits**: If the user only asked for a review or audit, give the final report with suggested fixes and change nothing.
+3. **Reproduce**: Before editing, trigger each crash and run the project's own tests. Note the exact commands and which tests already fail.
+4. **Prevent**: Check outside data once, where it enters the program. Trust it after that, and don't repeat the check in internal functions.
+5. **Handle**: If a failure can't be prevented, catch it where the program can do something useful, such as retry, ask again, or stop with a clear message. Give every call to an outside service a time limit.
+6. **Add a Safety Net**: Make sure one handler at the outermost level catches anything unexpected. It logs the full error and shows the user a short, helpful message. Use the framework's own handler if it has one.
+7. **Verify**: Rerun the exact commands from step three. Do not swap in easier ones. List any test that passed before and fails now. If you can't run something, say so and give the user the input to try. Remove temporary test files.
 
 ## Rules
 - **Don't Invent Values.** Only use a default when it is truly correct. A missing price is not `0`.
-- **Don't Swallow Errors.** Never leave a `catch` empty or log an error and carry on as if nothing happened.
+- **Don't Swallow Errors.** Never leave a `catch` empty or log an error and carry on as if nothing happened. 
 - **Don't Wrap Everything.** Catch specific errors around specific operations. Only the safety net catches everything.
 - **Don't Expose Details.** Keep stack traces and private data out of messages shown to users.
+- **Don't Claim What You Didn't Run.** Only mark a problem as fixed in the final report if you actually executed the failing input against the fixed code and confirmed that the error is gone.
 - **Don't Change Anything Else.** Leave working behavior as it is.
 
 ## Final Report
