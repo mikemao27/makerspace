@@ -36,8 +36,8 @@ Make sure the user never sees an error that was not planned for. Prevent the err
 ## Final Report
 List the most serious problems first.
 
-| Location | What Could Go Wrong | Fix | Tested? |
+| Location | What Could Go Wrong | Fix | Status? |
 | :--- | :--- | :--- | :--- |
-| `file:line` | The cause and what the user would have seen. | How it is prevented or handled. | Yes / No |
+| `file:line` | The cause and what the user would have seen. | How it is prevented or handled. | Fixed / Not Fixed |
 
 **Remaining Risks**: List anything this code can't control, such as failures inside a platform or outside service. Leave this out if there are none.
